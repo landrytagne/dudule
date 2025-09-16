@@ -1,0 +1,6 @@
+setItem(key, value): enregistrer et /ou ecraser une valeur 
+getItem(key): récupérer une valeur
+removeItem(key): supprimer la valeur/clé
+clear(): vide le storage
+lenght: retourne le nb de clés stochées
+key(index): retourne la clé correspondant à l'index fourni
